@@ -128,6 +128,7 @@ Skills for working with complex file formats:
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
+| **[mckinsey-problem-solving-skill](https://github.com/succtorlin/mckinsey-problem-solving-skill)** | Encodes McKinsey & Company's complete problem-solving methodology — MECE, Issue Trees, Pyramid Principle, SCQA, So What Test, and the 7-Step Process. Helps structure any business problem, communicate top-down, and synthesize findings like a management consultant. |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
